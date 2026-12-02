@@ -26,7 +26,7 @@ from PIL import Image
 OPENAI_API = "https://api.openai.com/v1/images/generations"
 # gpt-image-1 was retired from the account (400 "model does not exist"), so the
 # model is overridable without a code change.
-OPENAI_MODEL = os.environ.get("OPENAI_IMAGE_MODEL", "").strip() or "gpt-image-1.5"
+OPENAI_MODEL = os.environ.get("OPENAI_IMAGE_MODEL", "").strip() or "gpt-image-2"
 FAL_API = "https://fal.run/fal-ai/flux/dev"
 
 OPENAI_SIZES = {"hero": "1536x1024", "01": "1024x1024", "02": "1024x1024"}

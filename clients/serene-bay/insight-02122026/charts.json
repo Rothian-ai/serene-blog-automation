@@ -1,0 +1,60 @@
+{
+ "slug": "dubai-handover-pipeline-scheduled-vs-delivered",
+ "charts": {
+  "01": {
+   "type": "hbar",
+   "title": "Dubai homes scheduled for Q4 2026 against completions expected",
+   "categories": [
+    "Scheduled (CM)",
+    "Expected, high (CM)",
+    "Expected (C&W)",
+    "Expected, low (CM)"
+   ],
+   "series": [
+    {
+     "name": "Units",
+     "values": [
+      24400,
+      12200,
+      10500,
+      7300
+     ]
+    }
+   ],
+   "prefix": "",
+   "suffix": "",
+   "decimals": 0,
+   "source": "CM: Cavendish Maxwell Q3 2026 report, via Khaleej Times. C&W: Cushman & Wakefield Core MarketBeat Dubai Residential Q3 2026",
+   "alt": "Bar chart comparing Cavendish Maxwell's 24,400 Dubai units scheduled for Q4 2026 with its expected range of 7,300 to 12,200 completions and Cushman & Wakefield Core's 10,500 expected"
+  },
+  "02": {
+   "type": "hbar",
+   "title": "Dubai residential supply for 2027, three published figures",
+   "categories": [
+    "CM, H1 2026 report",
+    "CM, Q3 2026 report",
+    "C&W, Q3 2026 report"
+   ],
+   "series": [
+    {
+     "name": "Units",
+     "values": [
+      162500,
+      136100,
+      60000
+     ]
+    }
+   ],
+   "notes": [
+    "scheduled",
+    "scheduled",
+    "approx."
+   ],
+   "prefix": "",
+   "suffix": "",
+   "decimals": 0,
+   "source": "CM: Cavendish Maxwell, via Zawya and Khaleej Times. C&W: Cushman & Wakefield Core MarketBeat Dubai Residential Q3 2026",
+   "alt": "Bar chart of 2027 Dubai supply figures: Cavendish Maxwell scheduled 162,500 units in its H1 2026 report and 136,100 in its Q3 2026 report, against Cushman & Wakefield Core's figure of about 60,000"
+  }
+ }
+}
