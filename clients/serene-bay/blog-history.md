@@ -9,6 +9,7 @@ Never repeat a title, an angle, or a focus keyphrase listed here.
 
 | Date | Title | Slug | Category | Focus keyphrase | Status |
 |---|---|---|---|---|---|
+| 2026-12-09 | Off-plan expression of interest: what the deposit secures in Dubai and Abu Dhabi | `off-plan-expression-of-interest-dubai-abu-dhabi` | Buyer Guides | off-plan expression of interest | draft PR serene-2#24 |
 | 2026-11-11 | Off-plan service charges in Dubai: when the bill starts and how to estimate it | `off-plan-service-charges-dubai-when-they-start` | Buyer Guides | off-plan service charges | draft PR serene-2#19 |
 | 2026-10-19 | Off-plan mortgage pre-approval in Dubai: what a bank commits to at booking | `off-plan-mortgage-pre-approval-dubai` | Buyer Guides | off-plan mortgage pre-approval | draft PR serene-2#4 |
 | 2026-10-14 | Dubai off-plan sales figures: why four reports give four answers | `dubai-off-plan-sales-figures-how-to-read` | Market Analysis | Dubai off-plan sales figures | draft PR (serene-2 #3) |
