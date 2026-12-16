@@ -1,0 +1,29 @@
+{
+ "slug": "abu-dhabi-off-plan-disclosure-statement-before-you-sign",
+ "charts": {
+  "01": {
+   "type": "hbar",
+   "title": "Off-plan share of Abu Dhabi residential sales, H1 2026, by publisher and measure",
+   "categories": [
+    "ADREC, value",
+    "ADREC, deals",
+    "ADXinteract, sales"
+   ],
+   "series": [
+    {
+     "name": "Off-plan share",
+     "values": [
+      89,
+      82,
+      78
+     ]
+    }
+   ],
+   "prefix": "",
+   "suffix": "%",
+   "decimals": 0,
+   "source": "ADREC Abu Dhabi Real Estate Market Report H1 2026; ADXinteract via Khaleej Times, 1 Jul 2026",
+   "alt": "Bar chart of the off-plan share of Abu Dhabi residential sales in H1 2026: 89 per cent of value and 82 per cent of deals according to ADREC, and 78 per cent of sales according to ADXinteract"
+  }
+ }
+}
