@@ -1,0 +1,8 @@
+{"slug": "abu-dhabi-off-plan-mortgage-50-per-cent-rule", "charts": {"01": {
+  "type": "stacked",
+  "title": "Share of price due before and at handover, four payment plans",
+  "categories": ["Saadiyat Lagoons", "Faya Al Saadiyat", "Saadiyat Lagoons\nPhase 2", "Yas Living"],
+  "series": [{"name": "Before handover (deposit and construction)", "values": [40, 40, 60, 65]}, {"name": "On handover", "values": [60, 60, 40, 35]}],
+  "suffix": "%", "decimals": 0,
+  "source": "Payment plans as listed on Property Finder for four Aldar projects, read 23 December 2026. Deposit and construction shares added together (our calculation). A registered off-plan mortgage needs 50% paid.",
+  "alt": "Share of the price due before and at handover on four Aldar payment plans: two collect 40 per cent before handover and two collect 60 per cent or more"}}}
