@@ -1,0 +1,32 @@
+{
+  "slug": "branded-residences-dubai-premium-if-the-brand-leaves",
+  "charts": {
+    "01": {
+      "type": "hbar",
+      "title": "The closer the comparison, the smaller the branded premium in Dubai",
+      "categories": [
+        "All Dubai off-plan flats",
+        "Same location (CBRE)",
+        "Morgan's own set",
+        "Like for like (CBRE)",
+        "Same district (median)"
+      ],
+      "series": [
+        {
+          "name": "Premium",
+          "values": [
+            92,
+            65,
+            56,
+            40,
+            22
+          ]
+        }
+      ],
+      "suffix": "%",
+      "decimals": 0,
+      "source": "CBRE (2026 report, approximate); Morgan's International Realty (H1 2026); Dubai Unpacked analysis of DLD off-plan flat sales, 12 months to 26 Nov 2026",
+      "alt": "Bar chart of five measures of the Dubai branded residence premium: 92 per cent against all Dubai off-plan flats, 65 per cent against the same location, 56 per cent in Morgan's comparison, 40 per cent like for like and 22 per cent in the middle district"
+    }
+  }
+}
